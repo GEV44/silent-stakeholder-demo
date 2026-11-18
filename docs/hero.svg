@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="The Silent Stakeholder: ranked product opportunities with verified evidence">
+  <rect width="1200" height="400" rx="18" fill="#0f172a"/>
+  <text x="60" y="90" font-family="Georgia, serif" font-size="46" font-weight="700" fill="#f8fafc">The Silent Stakeholder</text>
+  <text x="60" y="130" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#94a3b8">Roadmap gap report from app-store reviews, with traceable evidence</text>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <g transform="translate(60 170)"><rect width="250" height="90" rx="12" fill="#1e293b"/><text x="20" y="50" font-size="40" font-weight="700" fill="#5eead4">2,974</text><text x="20" y="76" font-size="16" fill="#94a3b8">user signals</text></g>
+    <g transform="translate(330 170)"><rect width="250" height="90" rx="12" fill="#1e293b"/><text x="20" y="50" font-size="40" font-weight="700" fill="#5eead4">774</text><text x="20" y="76" font-size="16" fill="#94a3b8">roadmap records</text></g>
+    <g transform="translate(600 170)"><rect width="250" height="90" rx="12" fill="#1e293b"/><text x="20" y="50" font-size="40" font-weight="700" fill="#5eead4">843 / 843</text><text x="20" y="76" font-size="16" fill="#94a3b8">quotes verified</text></g>
+    <g transform="translate(870 170)"><rect width="270" height="90" rx="12" fill="#1e293b"/><text x="20" y="50" font-size="40" font-weight="700" fill="#5eead4">5</text><text x="20" y="76" font-size="16" fill="#94a3b8">ranked findings</text></g>
+    <text x="60" y="320" font-size="20" fill="#e2e8f0">1  Dependable account and self-hosted access  ·  Not on the board</text>
+    <text x="60" y="352" font-size="20" fill="#e2e8f0">3  Lossless drafting and publishing  ·  Not on the board</text>
+    <text x="60" y="384" font-size="14" fill="#64748b">Snapshot of wordpress-mobile/WordPress-Android · deterministic baseline · scores are not probabilities</text>
+  </g>
+</svg>
